@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>AquaFix Sewage Services</title>
+
+    <!-- Bootstrap 5 CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+  </head>
+  <body>
+    <!-- Sticky Navbar -->
+    <nav id="mainNavbar" class="navbar navbar-expand-lg navbar-light bg-white shadow-sm sticky-top">
+      <div class="container">
+        <a class="navbar-brand fw-bold" href="#">AquaFix</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navmenu">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navmenu">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+            <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+            <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+          </ul>
+          <a class="btn btn-primary ms-3" href="#contact">Book Now</a>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Main content -->
+    <main>
+      {% block content %}{% endblock %}
+    </main>
+
+    <!-- Footer -->
+    <!-- Footer -->
+<footer class="bg-dark text-light pt-5 pb-3 mt-5">
+  <div class="container">
+    <div class="row">
+
+      <!-- Quick Links -->
+      <div class="col-md-3 col-sm-6 mb-4">
+        <h5 class="fw-bold mb-3">Quick Links</h5>
+        <ul class="list-unstyled">
+          <li><a href="#home" class="text-light text-decoration-none">Home</a></li>
+          <li><a href="#about" class="text-light text-decoration-none">About Us</a></li>
+          <li><a href="#services" class="text-light text-decoration-none">Services</a></li>
+          <li><a href="#drainage" class="text-light text-decoration-none">Drainage Cleaning</a></li>
+          <li><a href="#manhole" class="text-light text-decoration-none">Manhole Cleaning</a></li>
+          <li><a href="#contact" class="text-light text-decoration-none">Contact Us</a></li>
+        </ul>
+      </div>
+
+      <!-- Services -->
+      <div class="col-md-3 col-sm-6 mb-4">
+        <h5 class="fw-bold mb-3">Our Services</h5>
+        <ul class="list-unstyled">
+          <li><a href="#slidge" class="text-light text-decoration-none">Sludge Removal Service</a></li>
+          <li><a href="#highpressure" class="text-light text-decoration-none">High Pressure Cleaning</a></li>
+          <li><a href="#stp" class="text-light text-decoration-none">STP Tank Cleaning</a></li>
+          <li><a href="#sewagesucker" class="text-light text-decoration-none">Sewage Sucker Cleaning</a></li>
+        </ul>
+      </div>
+
+      <!-- Address with Map -->
+      <div class="col-md-3 col-sm-6 mb-4">
+        <h5 class="fw-bold mb-3">Address</h5>
+        <p class="mb-1">
+          HNO: 11-21-669/B/1,<br>
+          NTR Nagar, LB Nagar,<br>
+          Hyderabad, Telangana 500074
+        </p>
+        <p class="mb-2"><strong>Phone:</strong> 
+          <a href="tel:09999999999" class="text-light text-decoration-none">09999999999</a>
+        </p>
+        
+      <!-- Social Media -->
+      <div class="col-md-3 col-sm-6 mb-4">
+        <h5 class="fw-bold mb-3">Follow Us</h5>
+        <div>
+          <a href="#" class="text-light fs-4 me-3"><i class="bi bi-facebook"></i></a>
+          <a href="#" class="text-light fs-4 me-3"><i class="bi bi-twitter"></i></a>
+          <a href="#" class="text-light fs-4 me-3"><i class="bi bi-instagram"></i></a>
+          <a href="#" class="text-light fs-4"><i class="bi bi-linkedin"></i></a>
+        </div>
+      </div>
+
+    </div>
+
+    <hr class="border-secondary">
+    <div class="text-center">
+      <p class="mb-0">&copy; 2025 AquaFix Sewage Services — Professional Sewage & Drain Cleaning</p>
+    </div>
+  </div>
+</footer>
+
+
+    <!-- Bootstrap & JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+  </body>
+</html>

@@ -1,0 +1,53 @@
+:root{
+  --primary:#0d6efd;
+  --muted:#6c757d;
+  --bg:#f8f9fa;
+  font-family: 'Roboto', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+}
+
+body {
+  background: #ffffff;
+  color: #222;
+}
+
+/* placeholder style */
+.placeholder-img {
+  background: linear-gradient(90deg, #e9ecef, #f8f9fa);
+  border: 1px solid #e2e6ea;
+  display: block;
+  width: 100%;
+  border-radius: 6px;
+}
+
+/* hero tweaks */
+#home { padding-top: 0; padding-bottom: 0; }
+
+/* cards */
+.card .placeholder-img { border-radius: 4px; }
+
+/* sticky navbar shadow slightly */
+.navbar.shadow-sm { box-shadow: 0 2px 8px rgba(0,0,0,0.06); }
+
+/* form */
+form .form-label { font-weight: 500; }
+
+/* carousel text shadow */
+.text-shadow {
+  text-shadow: 0 2px 8px rgba(0,0,0,0.7);
+}
+
+/* steps section */
+.step-card {
+  background: #fff;
+  border-radius: 8px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.step-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+}
+
+/* small screens tweaks */
+@media (max-width: 575px){
+  .display-6 { font-size: 1.6rem; }
+}
